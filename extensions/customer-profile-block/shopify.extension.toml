@@ -1,0 +1,536 @@
+api_version = "2025-04"
+
+# Text Block Extension
+[[extensions]]
+type = "ui_extension"
+name = "Profile Text Block"
+handle = "profile-text-block"
+uid = "d01d785d-694c-350f-69e7-3de52c2a2d088c68f216"
+
+[[extensions.targeting]]
+target = "customer-account.profile.block.render"
+module = "./src/TextBlock.jsx"
+
+[[extensions.targeting]]
+target = "customer-account.order-status.block.render"
+module = "./src/TextBlock.jsx"
+
+[[extensions.targeting]]
+target = "customer-account.order-index.block.render"
+module = "./src/TextBlock.jsx"
+
+[extensions.settings]
+  [[extensions.settings.fields]]
+  key = "text_type"
+  name = "Text Type"
+  type = "single_line_text_field"
+  default = "paragraph"
+
+  [[extensions.settings.fields]]
+  key = "content"
+  name = "Content"
+  type = "multi_line_text_field"
+  default = "Enter your text here"
+
+  [[extensions.settings.fields]]
+  key = "size"
+  name = "Text Size"
+  type = "single_line_text_field"
+  default = "medium"
+
+  [[extensions.settings.fields]]
+  key = "emphasis"
+  name = "Text Style"
+  type = "single_line_text_field"
+  default = "normal"
+
+  [[extensions.settings.fields]]
+  key = "alignment"
+  name = "Alignment (start, center, end)"
+  type = "single_line_text_field"
+  default = "start"
+
+  [[extensions.settings.fields]]
+  key = "full_width"
+  name = "Full Width"
+  type = "boolean"
+  default = false
+
+  [[extensions.settings.fields]]
+  key = "spacing"
+  name = "Spacing (none, extraTight, tight, base, loose, extraLoose)"
+  type = "single_line_text_field"
+  default = "base"
+
+# Button Extension
+[[extensions]]
+type = "ui_extension"
+name = "Profile Button"
+handle = "profile-button"
+uid = "4df2442d-90c4-7079-c7c3-dca20a183dea142a79ab"
+
+[[extensions.targeting]]
+target = "customer-account.profile.block.render"
+module = "./src/ButtonBlock.jsx"
+
+[[extensions.targeting]]
+target = "customer-account.order-status.block.render"
+module = "./src/ButtonBlock.jsx"
+
+[[extensions.targeting]]
+target = "customer-account.order-index.block.render"
+module = "./src/ButtonBlock.jsx"
+
+[extensions.settings]
+  [[extensions.settings.fields]]
+  key = "button_text"
+  name = "Button Text"
+  type = "single_line_text_field"
+  default = "Click Here"
+
+  [[extensions.settings.fields]]
+  key = "button_url"
+  name = "Button URL"
+  type = "single_line_text_field"
+  default = "https://example.com"
+
+  [[extensions.settings.fields]]
+  key = "button_style"
+  name = "Button Style"
+  type = "single_line_text_field"
+  default = "primary"
+
+  [[extensions.settings.fields]]
+  key = "action_id"
+  name = "Action ID (optional)"
+  type = "single_line_text_field"
+  default = ""
+
+  [[extensions.settings.fields]]
+  key = "alignment"
+  name = "Alignment (start, center, end)"
+  type = "single_line_text_field"
+  default = "start"
+
+  [[extensions.settings.fields]]
+  key = "full_width"
+  name = "Full Width"
+  type = "boolean"
+  default = false
+
+  [[extensions.settings.fields]]
+  key = "spacing"
+  name = "Spacing (none, extraTight, tight, base, loose, extraLoose)"
+  type = "single_line_text_field"
+  default = "base"
+
+# Image Extension
+[[extensions]]
+type = "ui_extension"
+name = "Profile Image"
+handle = "profile-image"
+uid = "1b4ba4e9-42f1-c351-2343-cc18431f2424f34102b1"
+
+[[extensions.targeting]]
+target = "customer-account.profile.block.render"
+module = "./src/ImageBlock.jsx"
+
+[[extensions.targeting]]
+target = "customer-account.order-status.block.render"
+module = "./src/ImageBlock.jsx"
+
+[[extensions.targeting]]
+target = "customer-account.order-index.block.render"
+module = "./src/ImageBlock.jsx"
+
+[extensions.settings]
+  [[extensions.settings.fields]]
+  key = "image_url"
+  name = "Image URL"
+  type = "single_line_text_field"
+  default = "https://via.placeholder.com/600x200"
+
+  [[extensions.settings.fields]]
+  key = "alt_text"
+  name = "Alt Text"
+  type = "single_line_text_field"
+  default = "Profile image"
+
+  [[extensions.settings.fields]]
+  key = "aspect_ratio"
+  name = "Aspect Ratio"
+  type = "single_line_text_field"
+  default = "3"
+
+  [[extensions.settings.fields]]
+  key = "alignment"
+  name = "Alignment (start, center, end)"
+  type = "single_line_text_field"
+  default = "start"
+
+  [[extensions.settings.fields]]
+  key = "full_width"
+  name = "Full Width"
+  type = "boolean"
+  default = false
+
+  [[extensions.settings.fields]]
+  key = "spacing"
+  name = "Spacing (none, extraTight, tight, base, loose, extraLoose)"
+  type = "single_line_text_field"
+  default = "base"
+
+# Badge Extension
+[[extensions]]
+type = "ui_extension"
+name = "Profile Badge"
+handle = "profile-badge"
+uid = "37565b8c-3895-b960-41ab-035fa34e70fbead68692"
+
+[[extensions.targeting]]
+target = "customer-account.profile.block.render"
+module = "./src/BadgeBlock.jsx"
+
+[[extensions.targeting]]
+target = "customer-account.order-status.block.render"
+module = "./src/BadgeBlock.jsx"
+
+[[extensions.targeting]]
+target = "customer-account.order-index.block.render"
+module = "./src/BadgeBlock.jsx"
+
+[extensions.settings]
+  [[extensions.settings.fields]]
+  key = "badge_text"
+  name = "Badge Text"
+  type = "single_line_text_field"
+  default = "Badge"
+
+  [[extensions.settings.fields]]
+  key = "badge_tone"
+  name = "Badge Tone"
+  type = "single_line_text_field"
+  default = "info"
+
+  [[extensions.settings.fields]]
+  key = "alignment"
+  name = "Alignment (start, center, end)"
+  type = "single_line_text_field"
+  default = "start"
+
+  [[extensions.settings.fields]]
+  key = "full_width"
+  name = "Full Width"
+  type = "boolean"
+  default = false
+
+  [[extensions.settings.fields]]
+  key = "spacing"
+  name = "Spacing (none, extraTight, tight, base, loose, extraLoose)"
+  type = "single_line_text_field"
+  default = "base"
+
+# Link Extension
+[[extensions]]
+type = "ui_extension"
+name = "Profile Link"
+handle = "profile-link"
+uid = "df3481e6-a069-f917-c0cc-4aa6be7ee3a08196c0df"
+
+[[extensions.targeting]]
+target = "customer-account.profile.block.render"
+module = "./src/LinkBlock.jsx"
+
+[[extensions.targeting]]
+target = "customer-account.order-status.block.render"
+module = "./src/LinkBlock.jsx"
+
+[[extensions.targeting]]
+target = "customer-account.order-index.block.render"
+module = "./src/LinkBlock.jsx"
+
+[extensions.settings]
+  [[extensions.settings.fields]]
+  key = "link_text"
+  name = "Link Text"
+  type = "single_line_text_field"
+  default = "Click here"
+
+  [[extensions.settings.fields]]
+  key = "link_url"
+  name = "Link URL"
+  type = "single_line_text_field"
+  default = "https://example.com"
+
+  [[extensions.settings.fields]]
+  key = "alignment"
+  name = "Alignment (start, center, end)"
+  type = "single_line_text_field"
+  default = "start"
+
+  [[extensions.settings.fields]]
+  key = "full_width"
+  name = "Full Width"
+  type = "boolean"
+  default = false
+
+  [[extensions.settings.fields]]
+  key = "spacing"
+  name = "Spacing (none, extraTight, tight, base, loose, extraLoose)"
+  type = "single_line_text_field"
+  default = "base"
+
+# Divider Extension
+[[extensions]]
+type = "ui_extension"
+name = "Profile Divider"
+handle = "profile-divider"
+uid = "b08f59e4-c103-1a79-78ac-e448a170957764f6922b"
+
+[[extensions.targeting]]
+target = "customer-account.profile.block.render"
+module = "./src/DividerBlock.jsx"
+
+[[extensions.targeting]]
+target = "customer-account.order-status.block.render"
+module = "./src/DividerBlock.jsx"
+
+[[extensions.targeting]]
+target = "customer-account.order-index.block.render"
+module = "./src/DividerBlock.jsx"
+
+# TextField Form Extension
+[[extensions]]
+type = "ui_extension"
+name = "Form Text Field"
+handle = "form-text-field"
+uid = "de778ec7-5038-3853-0882-5ad603bee45f91360c96"
+
+[[extensions.targeting]]
+target = "customer-account.profile.block.render"
+module = "./src/TextFieldBlock.jsx"
+
+[[extensions.targeting]]
+target = "customer-account.order-status.block.render"
+module = "./src/TextFieldBlock.jsx"
+
+[[extensions.targeting]]
+target = "customer-account.order-index.block.render"
+module = "./src/TextFieldBlock.jsx"
+
+[extensions.settings]
+  [[extensions.settings.fields]]
+  key = "label"
+  name = "Field Label"
+  type = "single_line_text_field"
+  default = "Text Field"
+
+  [[extensions.settings.fields]]
+  key = "placeholder"
+  name = "Placeholder Text"
+  type = "single_line_text_field"
+  default = ""
+
+  [[extensions.settings.fields]]
+  key = "field_name"
+  name = "Field Name (for form submission)"
+  type = "single_line_text_field"
+  default = "field"
+
+  [[extensions.settings.fields]]
+  key = "required"
+  name = "Required Field"
+  type = "boolean"
+  default = false
+
+  [[extensions.settings.fields]]
+  key = "alignment"
+  name = "Alignment (start, center, end)"
+  type = "single_line_text_field"
+  default = "start"
+
+  [[extensions.settings.fields]]
+  key = "full_width"
+  name = "Full Width"
+  type = "boolean"
+  default = false
+
+  [[extensions.settings.fields]]
+  key = "spacing"
+  name = "Spacing (none, extraTight, tight, base, loose, extraLoose)"
+  type = "single_line_text_field"
+  default = "base"
+
+# Textarea Form Extension
+[[extensions]]
+type = "ui_extension"
+name = "Form Textarea"
+handle = "form-textarea"
+uid = "a6dd0e62-99e0-4333-2242-f755fe77c1bd68813558"
+
+[[extensions.targeting]]
+target = "customer-account.profile.block.render"
+module = "./src/TextareaBlock.jsx"
+
+[[extensions.targeting]]
+target = "customer-account.order-status.block.render"
+module = "./src/TextareaBlock.jsx"
+
+[[extensions.targeting]]
+target = "customer-account.order-index.block.render"
+module = "./src/TextareaBlock.jsx"
+
+[extensions.settings]
+  [[extensions.settings.fields]]
+  key = "label"
+  name = "Field Label"
+  type = "single_line_text_field"
+  default = "Message"
+
+  [[extensions.settings.fields]]
+  key = "placeholder"
+  name = "Placeholder Text"
+  type = "single_line_text_field"
+  default = ""
+
+  [[extensions.settings.fields]]
+  key = "field_name"
+  name = "Field Name (for form submission)"
+  type = "single_line_text_field"
+  default = "message"
+
+  [[extensions.settings.fields]]
+  key = "required"
+  name = "Required Field"
+  type = "boolean"
+  default = false
+
+  [[extensions.settings.fields]]
+  key = "rows"
+  name = "Number of Rows"
+  type = "number_integer"
+  default = 4
+
+  [[extensions.settings.fields]]
+  key = "alignment"
+  name = "Alignment (start, center, end)"
+  type = "single_line_text_field"
+  default = "start"
+
+  [[extensions.settings.fields]]
+  key = "full_width"
+  name = "Full Width"
+  type = "boolean"
+  default = false
+
+  [[extensions.settings.fields]]
+  key = "spacing"
+  name = "Spacing (none, extraTight, tight, base, loose, extraLoose)"
+  type = "single_line_text_field"
+  default = "base"
+
+# Checkbox Form Extension
+[[extensions]]
+type = "ui_extension"
+name = "Form Checkbox"
+handle = "form-checkbox"
+uid = "d44adb22-3d2d-f50e-e82d-3e39bb6c049f7df7e7cc"
+
+[[extensions.targeting]]
+target = "customer-account.profile.block.render"
+module = "./src/CheckboxBlock.jsx"
+
+[[extensions.targeting]]
+target = "customer-account.order-status.block.render"
+module = "./src/CheckboxBlock.jsx"
+
+[[extensions.targeting]]
+target = "customer-account.order-index.block.render"
+module = "./src/CheckboxBlock.jsx"
+
+[extensions.settings]
+  [[extensions.settings.fields]]
+  key = "label"
+  name = "Checkbox Label"
+  type = "single_line_text_field"
+  default = "Checkbox Option"
+
+  [[extensions.settings.fields]]
+  key = "field_name"
+  name = "Field Name (for form submission)"
+  type = "single_line_text_field"
+  default = "checkbox"
+
+  [[extensions.settings.fields]]
+  key = "alignment"
+  name = "Alignment (start, center, end)"
+  type = "single_line_text_field"
+  default = "start"
+
+  [[extensions.settings.fields]]
+  key = "full_width"
+  name = "Full Width"
+  type = "boolean"
+  default = false
+
+  [[extensions.settings.fields]]
+  key = "spacing"
+  name = "Spacing (none, extraTight, tight, base, loose, extraLoose)"
+  type = "single_line_text_field"
+  default = "base"
+
+# Form Submit Button Extension
+[[extensions]]
+type = "ui_extension"
+name = "Form Submit Button"
+handle = "form-submit-button"
+uid = "8fb20fcf-9a52-a9c2-f659-cbd17003ee961889de26"
+
+[[extensions.targeting]]
+target = "customer-account.profile.block.render"
+module = "./src/FormSubmitBlock.jsx"
+
+[[extensions.targeting]]
+target = "customer-account.order-status.block.render"
+module = "./src/FormSubmitBlock.jsx"
+
+[[extensions.targeting]]
+target = "customer-account.order-index.block.render"
+module = "./src/FormSubmitBlock.jsx"
+
+[extensions.settings]
+  [[extensions.settings.fields]]
+  key = "button_text"
+  name = "Button Text"
+  type = "single_line_text_field"
+  default = "Submit"
+
+  [[extensions.settings.fields]]
+  key = "submit_url"
+  name = "Submit URL (where form data goes)"
+  type = "single_line_text_field"
+  default = "/pages/thank-you"
+
+  [[extensions.settings.fields]]
+  key = "button_style"
+  name = "Button Style"
+  type = "single_line_text_field"
+  default = "primary"
+
+  [[extensions.settings.fields]]
+  key = "alignment"
+  name = "Alignment (start, center, end)"
+  type = "single_line_text_field"
+  default = "start"
+
+  [[extensions.settings.fields]]
+  key = "full_width"
+  name = "Full Width"
+  type = "boolean"
+  default = false
+
+  [[extensions.settings.fields]]
+  key = "spacing"
+  name = "Spacing (none, extraTight, tight, base, loose, extraLoose)"
+  type = "single_line_text_field"
+  default = "base"
